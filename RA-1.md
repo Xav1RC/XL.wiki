@@ -1,13 +1,12 @@
 #  1. Hardware del PC i la seva relació amb les xarxes  
-Estructura i classes d'ordinadors: Els equips informàtics es componen de hardware (components físics com la CPU, la placa mare, la memòria RAM i la targeta de xarxa o NIC), el sistema operatiu que gestiona aquests recursos, i les aplicacions (locals o de xarxa)
-. Segons la seva funció, els ordinadors es classifiquen en equips d'usuari (ordinadors de sobretaula, portàtils, estacions de treball o workstations) i servidors (dissenyats en formats de torre, bastidor/rack o blade, així com ordinadors centrals o mainframes per a grans corporacions), els quals compten amb components redundants i capacitat per atendre múltiples peticions de xarxa
-.
-Representació i mesura de dades: La informació s'emmagatzema internament en format binari utilitzant bits (0 o 1) i bytes (grups de 8 bits), emprant codificacions com l'ASCII per representar caràcters
-. La capacitat s'organitza en potències de 2 (KiloByte, MegaByte, GigaByte, TeraByte)
-.
-Mitjans de transmissió i connexió: Les dades viatgen mitjançant polsos elèctrics (cables metàl·lics), polsos lluminosos (fibra òptica) o ones de ràdio (tecnologia sense fils)
-. Per connectar un equip a la xarxa s'utilitzen targetes de xarxa (NIC internes o externes via USB/ExpressCard), mòdems, punts d'accés (AP), extensors Wi-Fi o dispositius PLC (que aprofiten la xarxa elèctrica)
-.
+Estructura i classes d'ordinadors: 
+- Els equips informàtics es componen de hardware (components físics com la CPU, la placa mare, la memòria RAM i la targeta de xarxa o NIC), el sistema operatiu que gestiona aquests recursos, i les aplicacions (locals o de xarxa)  
+- Segons la seva funció, els ordinadors es classifiquen en equips d'usuari (ordinadors de sobretaula, portàtils, estacions de treball o workstations) i servidors (dissenyats en formats de torre, bastidor/rack o blade, així com ordinadors centrals o mainframes per a grans corporacions), els quals compten amb components redundants i capacitat per atendre múltiples peticions de xarxa.  
+
+- Representació i mesura de dades: La informació s'emmagatzema internament en format binari utilitzant bits (0 o 1) i bytes (grups de 8 bits), emprant codificacions com l'ASCII per representar caràcters.
+- La capacitat s'organitza en potències de 2 (KiloByte, MegaByte, GigaByte, TeraByte).  
+- Mitjans de transmissió i connexió: Les dades viatgen mitjançant polsos elèctrics (cables metàl·lics), polsos lluminosos (fibra òptica) o ones de ràdio (tecnologia sense fils).   
+- Per connectar un equip a la xarxa s'utilitzen targetes de xarxa (NIC internes o externes via USB/ExpressCard), mòdems, punts d'accés (AP), extensors Wi-Fi o dispositius PLC (que aprofiten la xarxa elèctrica).  
 # 2. Sistemes operatius i configuració de xarxa
 Funció del sistema operatiu: Actua com a intermediari o "traductor" entre les aplicacions d'usuari i el hardware
 . Els sistemes operatius de xarxa (NOS) permeten compartir recursos locals com si estiguessin connectats directament a l'equip
