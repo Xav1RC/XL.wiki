@@ -9,20 +9,20 @@
 - Per connectar un equip a la xarxa s'utilitzen targetes de xarxa (NIC internes o externes via USB/ExpressCard), mòdems, punts d'accés (AP), extensors Wi-Fi o dispositius PLC (que aprofiten la xarxa elèctrica).   
 
 # 2. Sistemes operatius i configuració de xarxa   
-Funció del sistema operatiu: Actua com a intermediari o "traductor" entre les aplicacions d'usuari i el hardware.  
+- Funció del sistema operatiu: Actua com a intermediari o "traductor" entre les aplicacions d'usuari i el hardware.  
    
-Els sistemes operatius de xarxa (NOS) permeten compartir recursos locals com si estiguessin connectats directament a l'equip. 
+- Els sistemes operatius de xarxa (NOS) permeten compartir recursos locals com si estiguessin connectats directament a l'equip. 
    
-Configuració IP: Per operar en una xarxa, qualsevol dispositiu necessita tres paràmetres fonamentals:  
- 1. l'adreça IP (identificador únic a la xarxa local),  
- 2. la màscara de subxarxa (que delimita la xarxa a la qual pertany) i  
- 3. la porta d'enllaç per defecte o gateway (per accedir a xarxes exteriors com Internet).   
+- Configuració IP: Per operar en una xarxa, qualsevol dispositiu necessita tres paràmetres fonamentals:  
+   A. L'adreça IP (identificador únic a la xarxa local)  
+   B. La màscara de subxarxa (que delimita la xarxa a la qual pertany)   
+   C. La porta d'enllaç per defecte o gateway (per accedir a xarxes exteriors com Internet).   
    
-Tipus d'adreçament: L'adreça IP es pot assignar de manera manual (estàtica), on l'administrador la fixa permanentment, o de manera automàtica (dinàmica) a través d'un servidor DHCP, que assigna i gestiona un conjunt d'adreces de forma escalable.  
+- Tipus d'adreçament: L'adreça IP es pot assignar de manera manual (estàtica), on l'administrador la fixa permanentment, o de manera automàtica (dinàmica) a través d'un servidor DHCP, que assigna i gestiona un conjunt d'adreces de forma escalable.  
 
-Denominació i manteniment: Els equips s'identifiquen mitjançant noms únics que han de reflectir-ne la funció i la ubicació (per exemple, Aula02_PC_13) per facilitar l'administració i el manteniment.  
+- Denominació i manteniment: Els equips s'identifiquen mitjançant noms únics que han de reflectir-ne la funció i la ubicació (per exemple, Aula02_PC_13) per facilitar l'administració i el manteniment.  
 
-Per garantir la seguretat, és imprescindible mantenir el sistema operatiu actualitzat amb pegats de seguretat per corregir vulnerabilitats.  
+- Per garantir la seguretat, és imprescindible mantenir el sistema operatiu actualitzat amb pegats de seguretat per corregir vulnerabilitats.  
 
 # 3. Connexió a la xarxa local i comunicació Ethernet  
 
