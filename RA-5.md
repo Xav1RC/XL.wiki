@@ -62,5 +62,5 @@ Aquest és el resum del material seleccionat (**Bloc3-Ra5 Resolució de probleme
 * **Documentació de xarxa:** Cal disposar de la línia base de rendiment (registrada en situació d'operació òptima), esquemes d'adreçament i mapes de topologia.
 * **Sistemes de *ticketing* i monitorització:** Organització del flux de treball mitjançant eines de gestió (com GLPI, osTicket, Zammad o taulers Kanban) i eines de monitorització per a un manteniment proactiu.
 
-Material generat per IA
+Material generat per IA  
 [Vídeo](https://youtu.be/cOEewaCKm5c)
