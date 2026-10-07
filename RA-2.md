@@ -82,6 +82,5 @@ Cat 7 | 10 Gbps | 600 MHz | Entorns blindats (ScTP) i zones propenses a interfer
 Cat 8 | 25 – 40 Gbps | 2000 MHz | Centres de dades i sistemes preparats per al futur.
 
 
-<p>🔌 Et gustaria explorar els detalls sobre els esquemes de de colors (T568A i T568B) o la normativa de connectors per completar el tema?</p></body></html><!--EndFragment-->
-</body>
-</html>
+![alt](url)
+<img width="2752" height="1536" alt="Guia_de_cablejat_de_xarxes" src="https://github.com/user-attachments/assets/faa6537f-2a49-4810-9a56-cbfc8fda527b" />
