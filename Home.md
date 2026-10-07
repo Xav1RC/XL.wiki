@@ -1,4 +1,4 @@
-# Una mica de resum de XL
+# Una mica de resum de XL, fet amb IA. Té una fiabilitat "moderada"
 
 * Bloc 1    
   - RA1  
