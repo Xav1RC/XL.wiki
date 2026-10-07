@@ -69,8 +69,7 @@ Aquest resum integra la informació de les dues fonts seleccionades (**Ra2.1_Cab
 
 <html>
 <body>
-<!--StartFragment--><html><head></head><body><p>Aquí teniu les taules comparatives del cablejat de xarxa basades en els materials seleccionats:</p>
-<h3><strong>1. Categories de cable de parell trenat (Ethernet)</strong></h3>
+<h3><strong>Categories de cable de parell trenat (Ethernet)</strong></h3>
 
 Categoria | Velocitat màxima | Freqüència / Amplada de banda | Cas d'ús / Aplicació principal
 -- | -- | -- | --
