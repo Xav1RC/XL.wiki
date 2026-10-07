@@ -35,3 +35,6 @@
 * **Tractament de dispositius i circuits:** Els equips contenen retardants de flama i metalls pesants que són altament contaminants si s'aboquen o es cremen. La recollida selectiva permet allargar la vida útil dels equips, recuperar-ne els components o desballestar-los mitjançant trituració.
 * **Reciclatge de cablejat de coure:** Les deixalleries disposen de contenidors específics per al cable elèctric, que es porta a gestors per recuperar-ne el metall i el plàstic mitjançant pelat o trituració i separació de fraccions. Per reduir el volum de residus, cal mesurar bé la quantitat de cable necessària abans de comprar-lo.
 
+Material generat per IA:  
+ - [Videoresum](https://youtu.be/c2LHqZlg2Fg)
+
