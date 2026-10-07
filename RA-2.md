@@ -66,3 +66,23 @@ Aquest resum integra la informació de les dues fonts seleccionades (**Ra2.1_Cab
   * **Sistemes d'etiquetatge i documentació:** Tots els elements (switches, routers, armaris, panells, ports i cables) han d'estar identificats de manera unívoca seguint estàndards com l'**ANSI/TIA-606-D** (per exemple, codis com `A2.P1.03` per indicar l'Armari 2, Patch Panel 1, Port 03) per tal de garantir un manteniment eficient.
 
 ---
+
+<html>
+<body>
+<!--StartFragment--><html><head></head><body><p>Aquí teniu les taules comparatives del cablejat de xarxa basades en els materials seleccionats:</p>
+<h3><strong>1. Categories de cable de parell trenat (Ethernet)</strong></h3>
+
+Categoria | Velocitat màxima | Freqüència / Amplada de banda | Cas d'ús / Aplicació principal
+-- | -- | -- | --
+Cat 3 | 10 Mbps | - | Línies telefòniques tradicionals.
+Cat 5 | 100 Mbps | 100 MHz | Instal·lacions antigues o entorns llegats (legacy).
+Cat 5e | 1 Gbps | 100 MHz | Xarxes domèstiques i oficines bàsiques.
+Cat 6 | 1 Gbps (fins a 10 Gbps en 55 m) | 250 MHz | Xarxes corporatives i d'empresa.
+Cat 6a | 10 Gbps | 500 MHz | Xarxes àrea local (LAN) d'alt rendiment.
+Cat 7 | 10 Gbps | 600 MHz | Entorns blindats (ScTP) i zones propenses a interferències (EMI).
+Cat 8 | 25 – 40 Gbps | 2000 MHz | Centres de dades i sistemes preparats per al futur.
+
+
+<p>🔌 Et gustaria explorar els detalls sobre els esquemes de de colors (T568A i T568B) o la normativa de connectors per completar el tema?</p></body></html><!--EndFragment-->
+</body>
+</html>
